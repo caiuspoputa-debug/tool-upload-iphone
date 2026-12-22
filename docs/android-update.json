@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "5.0.14",
+  "versionCode": 23,
+  "versionName": "5.0.17",
   "minSdk": 26,
-  "size": 2617177,
-  "sha256": "c2450bb9f343c7483f795f9f993cefbfacd9a48fabca88f7e2fd1c06b2b9ca87",
-  "apkUrl": "https://github.com/caiuspoputa-debug/tool-upload-iphone/releases/download/v5.0.14/Agenda-Frizerie-5.0.14.apk",
-  "notes": "Activare păstrată la actualizări și verificabilă offline. Instalările noi pornesc fără logo; la actualizare se păstrează logo-ul existent, inclusiv cel implicit anterior. Programările, backupurile și sincronizarea sunt păstrate."
+  "size": 2762484,
+  "sha256": "1b749c46daa139d352ba22fb9178bbb21b62f8f2224e918fc99346db278e5773",
+  "apkUrl": "https://github.com/caiuspoputa-debug/tool-upload-iphone/releases/download/v5.0.17/Agenda-Frizerie-5.0.17.apk",
+  "notes": "Verificare automată zilnică. Butonul Descarcă deschide browserul; APK-ul se deschide și se confirmă manual în Android. Instalatorul intern și permisiunea lui au fost eliminate. Programările și activarea se păstrează."
 }
